@@ -1,1 +1,1 @@
-Welcome to the template wiki!
+Welcome to the wiki!
